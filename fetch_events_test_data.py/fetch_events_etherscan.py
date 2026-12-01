@@ -134,7 +134,7 @@ def fetch_logs(topic0, start, end):
     if len(logs) < PAGE:                # moins de 1 000 résultats : l'intervalle est complet
         return logs
     mid = (start + end) // 2                # sinon, on coupe l'intervalle en deux
-    return fetch_logs(topic0, start, mid) + fetch_logs(topic0, mid + 1, end). #et on recommence sur chaque moitié
+    return fetch_logs(topic0, start, mid) + fetch_logs(topic0, mid + 1, end) #et on recommence sur chaque moitié
  
 
 def addr(x):
